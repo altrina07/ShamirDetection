@@ -1,0 +1,54 @@
+Output for Test case 1:
+
+Input shares (4):
+Share(key=1, x=1, y=4)
+Share(key=2, x=2, y=7)
+Share(key=3, x=3, y=12)
+Share(key=6, x=6, y=39)
+
+Best candidate secret f(0): 3
+Secret as integer: 3
+Number of shares consistent with this secret/polynomial: 4 / 4
+
+Consistent shares:
+  key=1 x=1 y=4
+  key=2 x=2 y=7
+  key=3 x=3 y=12
+  key=6 x=6 y=39
+
+Detected bad (inconsistent) shares:
+0
+
+
+
+Output for Test case 2 :
+
+Input shares (10):
+Share(key=1, x=1, y=995085094601491)
+Share(key=2, x=2, y=320923294898495900)
+Share(key=3, x=3, y=196563650089608567)
+Share(key=4, x=4, y=1016509518118225951)
+Share(key=5, x=5, y=3711974121218449851)
+Share(key=6, x=6, y=10788619898233492461)
+Share(key=7, x=7, y=26709394976508342463)
+Share(key=8, x=8, y=58725075613853308713)
+Share(key=9, x=9, y=117852986202006511971)
+Share(key=10, x=10, y=220003896831595324801)
+
+Best candidate secret f(0): 79836264049851
+Secret as integer: 79836264049851
+Number of shares consistent with this secret/polynomial: 8 / 10
+
+Consistent shares:
+  key=1 x=1 y=995085094601491
+  key=3 x=3 y=196563650089608567
+  key=4 x=4 y=1016509518118225951
+  key=5 x=5 y=3711974121218449851
+  key=6 x=6 y=10788619898233492461
+  key=7 x=7 y=26709394976508342463
+  key=9 x=9 y=117852986202006511971
+  key=10 x=10 y=220003896831595324801
+
+Detected bad (inconsistent) shares:
+  key=2 x=2 y=320923294898495900
+  key=8 x=8 y=58725075613853308713
